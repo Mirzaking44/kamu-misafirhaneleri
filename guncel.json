@@ -1,0 +1,78 @@
+{
+ "guncelleme": "2026-12-22",
+ "kampanyalar": [
+  {
+   "oran": "%50",
+   "baslik": "Öğretmenevlerinde yarı fiyat",
+   "kim": "Öğretmenler, MEB personeli, emeklileri ve yakınları",
+   "metin": "Konaklamada sivil misafir fiyatının yarısını ödersin. Kahvaltı bu indirime girmiyor. Rezervasyonda kurum kimliğini hazır tut.",
+   "sure": "1 Ocak 2026’dan beri",
+   "bitis": "",
+   "kaynak": "https://www.meb.gov.tr/ogretmenevlerinde-konaklama-hizmetlerine-iliskin-kapsam-genisletildi/haber/39459/tr",
+   "kaynakAdi": "MEB duyurusu",
+   "git": "cat:Öğretmenevi",
+   "gitAdi": "Öğretmenevlerini gör",
+   "a": "#62b6ff",
+   "b": "#1c63d6",
+   "tur": "Konaklama"
+  },
+  {
+   "oran": "0 TL",
+   "baslik": "Küçük çocuklara ücretsiz konaklama",
+   "kim": "Kamunun eğitim ve dinlenme tesislerinde kalan aileler",
+   "metin": "1 Ocak 2023’ten sonra doğan çocuktan konaklama ücreti alınmaz. 2020 başı ile 2023 başı arasında doğanlar yarısını öder. Misafirhaneler için böyle bir kural yok, ararken sor.",
+   "sure": "",
+   "bitis": "2026-12-31",
+   "kaynak": "https://www.memurlar.net/haber/1156092/2026-yili-kamu-sosyal-tesisleri-tebligi-yayimlandi.html",
+   "kaynakAdi": "2026 Kamu Sosyal Tesisleri Tebliği",
+   "git": "cat:Sosyal tesis",
+   "gitAdi": "Sosyal tesisleri gör",
+   "a": "#ff9fc4",
+   "b": "#c92f74",
+   "tur": "Konaklama"
+  },
+  {
+   "oran": "Personel fiyatı",
+   "baslik": "Şehit yakını, gazi ve emekliye indirim",
+   "kim": "Şehit yakınları, gaziler, vazife malulleri ve kamu emeklileri",
+   "metin": "Kamu sosyal tesislerinde kurumun kendi personeliyle aynı tarifeden yararlanırsın. Durumunu gösteren belgeyi yanında götür.",
+   "sure": "",
+   "bitis": "2026-12-31",
+   "kaynak": "https://www.memurlar.net/haber/1156092/2026-yili-kamu-sosyal-tesisleri-tebligi-yayimlandi.html",
+   "kaynakAdi": "2026 Kamu Sosyal Tesisleri Tebliği",
+   "git": "cat:Sosyal tesis",
+   "gitAdi": "Sosyal tesisleri gör",
+   "a": "#2fd6b4",
+   "b": "#067563",
+   "tur": "Konaklama"
+  },
+  {
+   "oran": "%20",
+   "baslik": "Yurt içi uçak biletinde indirim",
+   "kim": "Öğretmenler, eşleri ve çocukları",
+   "metin": "Türk Hava Yolları iç hat uçuşlarında net bilet ücretinden düşülür. Miles&Smiles üyeliği gerekiyor.",
+   "sure": "",
+   "bitis": "2027-03-31",
+   "kaynak": "https://ogretmeniz.meb.gov.tr/",
+   "kaynakAdi": "ÖğretmenİZ",
+   "a": "#ff9d8a",
+   "b": "#d9463f",
+   "tur": "Yolculuk"
+  },
+  {
+   "oran": "%15",
+   "baslik": "Tren biletinde indirim",
+   "kim": "MEB’e bağlı resmî okul ve kurumlardaki öğretmenler",
+   "metin": "TCDD biletinde liste fiyatı üzerinden uygulanır. Bilet alırken öğretmen tarifesini seçmen gerekiyor.",
+   "sure": "Bitiş tarihi yazmıyor",
+   "bitis": "",
+   "kaynak": "https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/tcdd/",
+   "kaynakAdi": "ÖğretmenİZ",
+   "a": "#ffcf5c",
+   "b": "#d8860b",
+   "tur": "Yolculuk"
+  }
+ ],
+ "tesisler": {},
+ "yeniTesisler": []
+}
