@@ -1,2 +1,2 @@
 # kamu-misafirhaneleri
-Kamu-Misafirhaneleri uygulamasının güncel kampanya ve tesis bilgileri
+Kamu Misafirhanem uygulamasının güncel kampanya ve tesis bilgileri
